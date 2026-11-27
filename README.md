@@ -306,8 +306,34 @@ These moments drove home that real pentesting is about solving problems, not jus
 - Turn off directory listing where it's not needed.
 - Restrict access to staff and shareholder data.
 
-## Evidence
+## 📸 Evidence
 
+### Reconnaissance
+![Nslookup Result](screenshots/nslookup1.png)
+
+### Username Enumeration
+![Username Not Found](screenshots/m1-username.not.found.png)
+
+### Password Cracking
+![Password Recovery](screenshots/m2_1_password%20recovery.png)
+![Password Report 2](screenshots/m2_2_password_report.png)
+![Password Report 3](screenshots/m2_3_password_report.png)
+
+### PDF Access
+![PDF 1 Opened](screenshots/pdf1.opened.png)
+![PDF 2 Password](screenshots/pdf2-pswd.png)
+![PDF 2 Opened](screenshots/pdf2.opened.png)
+
+### Metadata Analysis
+![Metadata Clue](screenshots/m3_1_metadata_clue.png)
+
+### Database Backup
+![Backup Download](screenshots/m3_2_backup_download.png)
+
+### Staff & Shareholder Data
+![Staff Data A](screenshots/m3_staff_data_a.png)
+![Staff Data B](screenshots/m3_staff_data_b.png)
+![Shareholder Data](screenshots/m3_4_shareholder_data.png)
 
 ## ⚠️ Disclaimer
 

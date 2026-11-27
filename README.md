@@ -150,9 +150,19 @@ patient_report_2.pdf
 patient_report_3.pdf
 ```
 
-John the Ripper, paired with suitable wordlists, was used to crack the PDF passwords.
+pdfcrack, paired with the rockyou.txt wordlist, was used to crack the passwords of all three PDFs:
 
-The third PDF needed a separate wordlist once the first attempt came up empty — a reminder of how much wordlist choice matters for password testing.
+```
+$ pdfcrack --wordlist=/usr/share/wordlists/rockyou.txt patient_report_1.pdf
+found user-password: '123456'
+
+$ pdfcrack --wordlist=/usr/share/wordlists/rockyou.txt patient_report_2.pdf
+found user-password: 'password'
+
+$ pdfcrack --wordlist=/usr/share/wordlists/rockyou.txt patient_report_3.pdf
+found user-password: '!@#$%^&'
+
+```
 
 ### 🔧 6. QPDF Troubleshooting
 
@@ -287,7 +297,6 @@ This project meant working through:
 
 - Misleading enumeration results
 - SQL injection payload tuning
-- Picking the right password wordlists
 - Package install issues
 - File path confusion
 

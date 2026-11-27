@@ -305,3 +305,22 @@ These moments drove home that real pentesting is about solving problems, not jus
 - Keep backups outside the web root.
 - Turn off directory listing where it's not needed.
 - Restrict access to staff and shareholder data.
+
+## Evidence
+
+
+## ⚠️ Disclaimer
+
+This project was completed for educational and cybersecurity training purposes, and all activity stayed within an authorized scope.
+
+## 👧 Author
+**Owoseni Fiyinfoluwa Faithfulness**
+
+Cybersecurity Intern at Network Walks
+
+## 📌 Project Information 
+
+**Project:** Mediroza Hospital — Web Application Penetration Test|
+**Week:** 04|
+**Program Name:** Cybersecurity at Networkwalks|
+**Repository:** Github
